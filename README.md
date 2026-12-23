@@ -51,6 +51,8 @@ This is the first lab of my **Access Control List (ACL)** series. A **Standard A
 
 ## 🗺 Topology
 
+![Network topology](images/topology.png)
+
 ```
                          1.0.0.0 (Serial WAN)
         1.1.1.1  ●━━━━━━━━━━━━━━⚡━━━━━━━━━━━━━━●  1.1.1.2
@@ -320,6 +322,22 @@ The ACL has no connection tracking. It judges every packet that arrives on Se0/0
 - [ ] Named Standard ACL (edit with sequence numbers)
 - [ ] Extended ACL
 - [ ] VTY (Telnet/SSH) access restriction with ACL
+
+---
+
+## 📸 Screenshots
+
+**Ping**
+
+![Ping](images/01-ping.png)
+
+**Ping**
+
+![Ping](images/02-ping.png)
+
+**R1 ping**
+
+![R1 ping](images/03-r1-ping.png)
 
 ---
 
